@@ -23,6 +23,7 @@ MODEL_CONFIGS=(
     # "elevenlabs/scribe_v2          8"
     # "revai/machine                 4"
     # "revai/fusion                  4"
+    # "revai/machine_v3              4"
     # "speechmatics/enhanced         10"
     # "speechmatics/melia-1          10"
     # "aquavoice/avalon-v1-en        5"
